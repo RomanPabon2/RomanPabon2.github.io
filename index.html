@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FDF0DD">
+  <title>Sweet Bites</title>
+  <meta name="description" content="Galletas Sweet Bites: Vainilla con Oreo, Chocolate con Malvaviscos, Red Velvet y Monster Cookie. Bs 10 cada una.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=69">
+</head>
+<body>
+  <main class="layout">
+    <section class="showcase">
+      <figure class="stack-card">
+        <img src="img/stack.png" alt="Las cuatro galletas de Sweet Bites apiladas">
+      </figure>
+      <div class="showcase-copy">
+        <p class="mark">Sweet Bites</p>
+        <h2>Cuatro galletas, hechas con amor.</h2>
+        <ul>
+          <li>Vainilla con Oreo</li>
+          <li>Chocolate con Malvaviscos</li>
+          <li>Red Velvet</li>
+          <li>Monster Cookie</li>
+        </ul>
+        <p class="showcase-price">Todas a Bs 10</p>
+        <p class="showcase-contact">
+          <a href="https://instagram.com/sweet_bites_bolivia" target="_blank" rel="noopener">@sweet_bites_bolivia</a>
+          <a href="tel:+59165122544">65122544</a>
+        </p>
+      </div>
+    </section>
+
+    <div class="device" id="app">
+      <header>
+        <button class="icon-btn back is-hidden" id="backBtn" type="button" aria-label="Volver">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="titles">
+          <h1 id="title">Sweet Bites</h1>
+          <p id="subtitle">Hecho con amor</p>
+        </div>
+        <button class="icon-btn" id="headerCart" type="button" aria-label="Abrir pedido">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-1.6 8.2a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.6L5.2 4.8H3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.3" fill="currentColor"/><circle cx="17" cy="20" r="1.3" fill="currentColor"/></svg>
+          <span class="badge" id="headerBadge" data-n="0"></span>
+        </button>
+      </header>
+
+      <div class="stage" id="stage">
+        <span class="pill">Galletas</span>
+        <div class="floor" aria-hidden="true"></div>
+        <div class="floaters" aria-hidden="true">
+          <svg class="floater" viewBox="0 0 48 48"><path d="M24 40s-14-8.6-14-18a8 8 0 0 1 14-4 8 8 0 0 1 14 4c0 9.4-14 18-14 18z" fill="#A37753"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><ellipse cx="24" cy="26" rx="14" ry="10" fill="#3C4252"/><ellipse cx="20" cy="22" rx="5" ry="3" fill="#A37753"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><circle cx="24" cy="24" r="8" fill="#A37753"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><path d="M24 6l2.2 8.2L34 16l-6.4 4.6L30 30l-6-4.4L18 30l2.4-9.4L14 16l7.8-1.8z" fill="#0D1A2D"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><path d="M10 34c8-2 12-10 14-22 2 12 8 18 16 20-8 2-12 8-14 16-2-10-8-14-16-14z" fill="#3C4252"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><rect x="14" y="16" width="8" height="18" rx="4" fill="#A37753" transform="rotate(-18 18 25)"/><rect x="26" y="14" width="8" height="18" rx="4" fill="#0D1A2D" transform="rotate(16 30 23)"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><circle cx="24" cy="24" r="12" fill="#0D1A2D"/><circle cx="24" cy="24" r="5" fill="#FDF0DD"/></svg>
+          <svg class="floater" viewBox="0 0 48 48"><circle cx="16" cy="24" r="5" fill="#A37753"/><circle cx="28" cy="18" r="4" fill="#3C4252"/><circle cx="30" cy="30" r="4" fill="#0D1A2D"/></svg>
+        </div>
+        <div class="ring" id="ring"></div>
+        <p class="hint" id="hint">Desliza</p>
+      </div>
+
+      <section class="info" id="info">
+        <h2 id="cookieName">Vainilla con Oreo</h2>
+        <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+        <p class="price" id="cookiePrice">Bs 10</p>
+        <p class="tap-hint">Toca la galleta para pedirla</p>
+      </section>
+
+      <button class="fab" id="fab" type="button" aria-label="Abrir pedido">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-1.6 8.2a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.6L5.2 4.8H3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.3" fill="currentColor"/><circle cx="17" cy="20" r="1.3" fill="currentColor"/></svg>
+        <span class="badge" id="fabBadge" data-n="0"></span>
+      </button>
+
+      <section class="sheet" id="sheet" aria-hidden="true" inert>
+        <p class="stars" aria-hidden="true">★★★★★</p>
+        <p class="detail-copy" id="detailCopy"></p>
+        <div class="qty-row">
+          <span>Cantidad</span>
+          <div class="stepper">
+            <button type="button" id="minus" aria-label="Quitar una">−</button>
+            <strong id="qty">1</strong>
+            <button type="button" id="plus" aria-label="Agregar una">+</button>
+          </div>
+        </div>
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="detailTotal">Bs 10</strong>
+        </div>
+        <p class="already" id="already"></p>
+        <button class="add" id="addBtn" type="button">Agregar al pedido</button>
+      </section>
+
+      <div class="cart-layer" id="cartLayer" hidden>
+        <button class="scrim" id="cartScrim" type="button" aria-label="Cerrar pedido"></button>
+        <aside class="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+          <div class="cart-hero" id="cartHero"></div>
+          <div class="cart-body">
+            <div class="cart-head">
+              <h2 id="cartTitle">Tu pedido</h2>
+              <div class="cart-head-actions">
+                <button class="text-btn" id="clearCart" type="button" hidden>Vaciar</button>
+                <button class="text-btn" id="closeCart" type="button">Cerrar</button>
+              </div>
+            </div>
+            <ul class="cart-list" id="cartList"></ul>
+            <label class="note">
+              Nota para tu pedido
+              <textarea id="note" rows="2" placeholder="Por ejemplo: para las 5 de la tarde"></textarea>
+            </label>
+            <div class="cart-total">
+              <span>Total</span>
+              <strong id="cartTotal">Bs 0</strong>
+            </div>
+            <a class="wa" id="whatsapp" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+            <p class="cart-foot">@sweet_bites_bolivia · 65122544</p>
+          </div>
+        </aside>
+      </div>
+
+      <p class="toast" id="toast" role="status"></p>
+      <p class="sr" id="live" aria-live="polite"></p>
+    </div>
+  </main>
+  <script src="app.js?v=78"></script>
+</body>
+</html>
